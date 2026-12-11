@@ -1,5 +1,7 @@
 # woa-pipa: Windows 11 ARM64 on Xiaomi Pad 6 (pipa)
 
+NOTE : THIS REPO IS OLD, PLEASE SEE www.GitHub.com/nishant713/pipa-woa-v2
+
 Bring-up notes, patches and tooling for running **Windows 11 Pro ARM64** on the
 **Xiaomi Pad 6 (pipa, Snapdragon 870 / SM8250-AC)** with
 [Project Silicium Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium) UEFI and the
